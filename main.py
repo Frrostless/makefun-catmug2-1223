@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""A black cat freezes mid-paw beside the mug, looking pointedly elsewhere."""
+"""A tabby sits primly while its tail stays curled around the red mug."""
 
 import os
 import sys
 from pathlib import Path
 
-TITLE = "Black Cat Frozen Mid-Paw, Looking Elsewhere"
-ARTWORK = "black cat, raised paw, white mug, averted gaze"
+TITLE = "Tabby Tail Still Curled Around the Red Mug"
+ARTWORK = "grey tabby, tail on red mug handle, desk spill"
 SOURCE = Path(__file__).resolve().parent / "cat.png"
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 
