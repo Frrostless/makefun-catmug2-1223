@@ -13,8 +13,10 @@ PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 
 def main() -> int:
     data = SOURCE.read_bytes()
-    if not data.startswith(PNG_SIGNATURE):
+    if len(data) < 33 or not data.startswith(PNG_SIGNATURE):
         raise ValueError("cat.png is not a PNG")
+    if data[12:16] != b"IHDR":
+        raise ValueError("cat.png first chunk is not IHDR")
     width = int.from_bytes(data[16:20], "big")
     height = int.from_bytes(data[20:24], "big")
     if (width, height) != (1024, 1024):
